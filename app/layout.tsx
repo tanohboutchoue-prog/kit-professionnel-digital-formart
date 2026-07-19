@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: 'Digital FormArt - Software Kit | Formations Sage',
   description:
     'Accédez à des formations professionnelles sur les logiciels Sage, des outils prêts à l’emploi et une bibliothèque complète de ressources comptables, fiscales et RH. Logiciels et outils inclus à vie.',
+  icons: {
+    icon: '/images/logo_fond.jpeg',
+  },
   generator: 'v0.app',
 }
 
