@@ -24,6 +24,7 @@ const essentialFeatures = [
   "82 documents professionnels : Comptabilité, Fiscalité, Ressources Humaines, Audit, Contrôle de gestion, Codes Générales des Impôts (2020 à 2025)",
 ]
 
+
 const expertFeatures = [
   "Tout le contenu du Kit Professionnel",
   "Accès à la plateforme pendant 6 mois",
@@ -67,7 +68,7 @@ export function PricingSection() {
 
           <div className="mt-6 flex flex-col gap-1">
             <div className="flex items-baseline gap-1.5">
-              <span className="text-4xl font-extrabold tracking-tight text-primary">13 000</span>
+              <span className="text-4xl font-extrabold tracking-tight text-primary">13 500</span>
               <span className="text-lg font-semibold text-muted-foreground">FCFA</span>
             </div>
             <p className="text-sm text-muted-foreground">
